@@ -10,40 +10,9 @@
   <img alt="Masad791's GitHub profile" src="dark_mode.svg" />
 </picture>
 
- 
-### About Me
- 
-```php
-<?php
- 
-class Asad
-{
-    public string $role     = 'Full Stack Web Developer';
-    public string $location = 'Lahore, Pakistan 🇵🇰';
- 
-    public array $stack = [
-        'backend'  => ['PHP', 'Laravel', 'REST API', 'Laravel Sanctum'],
-        'database' => ['MySQL', 'PostgreSQL', 'Database Design', 'Redis'],
-        'frontend' => ['Blade', 'TailwindCSS', 'Bootstrap', 'JavaScript'],
-    ];
- 
-    public array $practices = [
-        'SOLID Principles',
-        'Clean Architecture',
-        'Service · Repository · DTO Pattern',
-        'nWidart Modular Architecture',
-    ];
- 
-    public function currentlyLearning(): string
-    {
-        return 'Advanced System Design & PostgreSQL Internals';
-    }
-}
-```
 
 ### Open Source
 
-- [three-gpu-pathtracer#894](https://github.com/gkjohnson/three-gpu-pathtracer/pull/894): fix render target attachments all sampling the same texture
 - [quarto-cli#15026](https://github.com/quarto-dev/quarto-cli/pull/15026): fix listing RSS feeds crashing on Windows with web-hosted images
  
 ---
